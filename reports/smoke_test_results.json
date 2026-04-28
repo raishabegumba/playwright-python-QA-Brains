@@ -1,0 +1,2564 @@
+[
+{
+  "description": [
+    "As a logged in customer",
+    "I want to manage products in cart",
+    "So that I can purchase selected items"
+  ],
+  "elements": [
+    {
+      "keyword": "Background",
+      "location": "features/web/cart.feature:8",
+      "name": "",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "name": "user is logged into ecommerce application",
+          "step_type": "given"
+        }
+      ],
+      "type": "background"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:11",
+      "name": "Add single product to cart",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.854733943939209,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:19"
+          },
+          "name": "user adds the first product to cart",
+          "result": {
+            "duration": 2.063727617263794,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:13",
+          "match": {
+            "arguments": [
+              {
+                "name": "count",
+                "value": "1"
+              }
+            ],
+            "location": "features/steps/cart_steps.py:39"
+          },
+          "name": "cart badge should display \"1\"",
+          "result": {
+            "duration": 0.0024847984313964844,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:15",
+      "name": "Add multiple products to cart",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.200153589248657,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:16",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:24"
+          },
+          "name": "user adds products with indexes 0,2,5",
+          "result": {
+            "duration": 10.774358987808228,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:17",
+          "match": {
+            "arguments": [
+              {
+                "name": "count",
+                "value": "3"
+              }
+            ],
+            "location": "features/steps/cart_steps.py:39"
+          },
+          "name": "cart badge should display \"3\"",
+          "result": {
+            "duration": 0.0017476081848144531,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:19",
+      "name": "Remove product from cart",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 6.191684722900391,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:20",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:29"
+          },
+          "name": "user adds products with indexes 0,1",
+          "result": {
+            "duration": 7.696793556213379,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:21",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:44"
+          },
+          "name": "user removes first product from cart",
+          "result": {
+            "duration": 0.06450510025024414,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:22",
+          "match": {
+            "arguments": [
+              {
+                "name": "count",
+                "value": "1"
+              }
+            ],
+            "location": "features/steps/cart_steps.py:39"
+          },
+          "name": "cart badge should display \"1\"",
+          "result": {
+            "duration": 0.0008504390716552734,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:24",
+      "name": "Increase product quantity",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 6.128159523010254,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:25",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:52"
+          },
+          "name": "user adds the first product to cart",
+          "result": {
+            "duration": 3.1884310245513916,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/cart.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.9208507537841797,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:27",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:63"
+          },
+          "name": "user increases quantity by 2",
+          "result": {
+            "duration": 0.15465378761291504,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:28",
+          "match": {
+            "arguments": [
+              {
+                "name": "count",
+                "value": "3"
+              }
+            ],
+            "location": "features/steps/cart_steps.py:39"
+          },
+          "name": "cart badge should display \"3\"",
+          "result": {
+            "duration": 0.0014848709106445312,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:30",
+      "name": "Decrease product quantity",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.508600950241089,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:31",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:34"
+          },
+          "name": "user adds products with indexes 0,1,2",
+          "result": {
+            "duration": 11.16983151435852,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/cart.feature:32",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 2.903099775314331,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:33",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:68"
+          },
+          "name": "user decreases quantity by 1",
+          "result": {
+            "duration": 11.225148916244507,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:34",
+          "match": {
+            "arguments": [
+              {
+                "name": "count",
+                "value": "2"
+              }
+            ],
+            "location": "features/steps/cart_steps.py:39"
+          },
+          "name": "cart badge should display \"2\"",
+          "result": {
+            "duration": 0.0005028247833251953,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:36",
+      "name": "Remove last item from cart",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 6.027349472045898,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:37",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:52"
+          },
+          "name": "user adds the first product to cart",
+          "result": {
+            "duration": 2.4457759857177734,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/cart.feature:38",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.9090752601623535,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:39",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:44"
+          },
+          "name": "user removes first product from cart",
+          "result": {
+            "duration": 10.18647050857544,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:40",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:78"
+          },
+          "name": "cart should be empty or badge hidden",
+          "result": {
+            "duration": 0.07522225379943848,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:43",
+      "name": "Quantity should not go below minimum",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.3038365840911865,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:44",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:52"
+          },
+          "name": "user adds the first product to cart",
+          "result": {
+            "duration": 2.3087103366851807,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/cart.feature:45",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 2.0340497493743896,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/cart.feature:46",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:73"
+          },
+          "name": "user decreases quantity by 5",
+          "result": {
+            "duration": 21.17122793197632,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:47",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:83"
+          },
+          "name": "quantity should remain valid",
+          "result": {
+            "duration": 0.012349605560302734,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "boundary"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/cart.feature:50",
+      "name": "Cart labels should be visible",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.7074010372161865,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/cart.feature:51",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:52"
+          },
+          "name": "user adds the first product to cart",
+          "result": {
+            "duration": 2.2243893146514893,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/cart.feature:52",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.756469488143921,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/cart.feature:53",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:88"
+          },
+          "name": "cart page labels should be visible",
+          "result": {
+            "duration": 0.01561737060546875,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "ui"
+      ],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/cart.feature:2",
+  "name": "Shopping cart functionality",
+  "status": "passed",
+  "tags": [
+    "smoke",
+    "regression",
+    "cart"
+  ]
+},
+
+{
+  "description": [
+    "As a customer with products in cart",
+    "I want to complete checkout",
+    "So that I can place an order successfully"
+  ],
+  "elements": [
+    {
+      "keyword": "Background",
+      "location": "features/web/checkout.feature:8",
+      "name": "",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "name": "user is logged into ecommerce application",
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "name": "user adds products with indexes 0,2",
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "name": "user opens cart page",
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "name": "user proceeds to checkout",
+          "step_type": "given"
+        }
+      ],
+      "type": "background"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:14",
+      "name": "Checkout page should load",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.351272821426392,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.714996814727783,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.8467929363250732,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.05312991142272949,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:15",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:32"
+          },
+          "name": "checkout information page should be displayed",
+          "result": {
+            "duration": 2.0354843139648438,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:17",
+      "name": "Successful order placement",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.3593573570251465,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.642033815383911,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.830564022064209,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.07474136352539062,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/checkout.feature:18",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:37"
+          },
+          "name": "user enters checkout details",
+          "result": {
+            "duration": 0.979931116104126,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:19",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.0609290599823,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:20",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:82"
+          },
+          "name": "user finishes the order",
+          "result": {
+            "duration": 0.050136566162109375,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:21",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:87"
+          },
+          "name": "order confirmation page should be displayed",
+          "result": {
+            "duration": 2.914560556411743,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:23",
+      "name": "Continue shopping after successful order",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.486546277999878,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 8.638981342315674,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.7291452884674072,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.0629112720489502,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/checkout.feature:24",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:37"
+          },
+          "name": "user enters checkout details",
+          "result": {
+            "duration": 0.947040319442749,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:25",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.0736145973205566,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:82"
+          },
+          "name": "user finishes the order",
+          "result": {
+            "duration": 0.04372906684875488,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:27",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:92"
+          },
+          "name": "user clicks continue shopping",
+          "result": {
+            "duration": 2.9481987953186035,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:28",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:97"
+          },
+          "name": "products page should be displayed",
+          "result": {
+            "duration": 0.4028127193450928,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:30",
+      "name": "Cancel checkout from information page",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.775176286697388,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.61175799369812,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.903076171875,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.11555695533752441,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/checkout.feature:31",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:62"
+          },
+          "name": "user cancels checkout",
+          "result": {
+            "duration": 1.0360870361328125,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:32",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:88"
+          },
+          "name": "cart page labels should be visible",
+          "result": {
+            "duration": 0.03801989555358887,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:35",
+      "name": "Submit checkout with blank fields",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.7181501388549805,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.91431450843811,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.9114344120025635,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.11159276962280273,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/checkout.feature:36",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.138885974884033,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:37",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:72"
+          },
+          "name": "checkout overview page should be displayed",
+          "result": {
+            "duration": 3.0244345664978027,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "negative"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:40",
+      "name": "Submit checkout with missing first name",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 6.170100450515747,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 8.138231039047241,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 2.1487507820129395,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.13312697410583496,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/checkout.feature:41",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:108"
+          },
+          "name": "user enters first name \"\" last name \"Begum\" zip \"400052\"",
+          "result": {
+            "duration": 1.1913957595825195,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:42",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.120692729949951,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:43",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:67"
+          },
+          "name": "checkout information page should remain displayed",
+          "result": {
+            "duration": 12.104607105255127,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "negative"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/checkout.feature:46",
+      "name": "Submit checkout with missing zip code",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/checkout.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.643274545669556,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.913384914398193,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.9731686115264893,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.1136317253112793,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/checkout.feature:47",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:113"
+          },
+          "name": "user enters first name \"Raisha\" last name \"Begum\" zip \"\"",
+          "result": {
+            "duration": 1.0899767875671387,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/checkout.feature:48",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.1430282592773438,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/checkout.feature:49",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:67"
+          },
+          "name": "checkout information page should remain displayed",
+          "result": {
+            "duration": 12.09468412399292,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "negative"
+      ],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/checkout.feature:2",
+  "name": "Checkout functionality",
+  "status": "passed",
+  "tags": [
+    "smoke",
+    "regression",
+    "checkout"
+  ]
+},
+
+{
+  "description": [
+    "As a logged in user",
+    "I want to manage favorite products",
+    "So that I can quickly revisit preferred items"
+  ],
+  "elements": [
+    {
+      "keyword": "Background",
+      "location": "features/web/favorites.feature:8",
+      "name": "",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "name": "user is logged into ecommerce application",
+          "step_type": "given"
+        }
+      ],
+      "type": "background"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:11",
+      "name": "Add product to favorites",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 8.26844334602356,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:19"
+          },
+          "name": "user adds first product to favorites",
+          "result": {
+            "duration": 2.857830047607422,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:13",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:24"
+          },
+          "name": "product should be added to favorites",
+          "result": {
+            "duration": 5.039447069168091,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:15",
+      "name": "Remove product from favorites",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 8.454893112182617,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:16",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:29"
+          },
+          "name": "user adds first product to favorites",
+          "result": {
+            "duration": 7.461235761642456,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:17",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:35"
+          },
+          "name": "user removes first product from favorites",
+          "result": {
+            "duration": 0.07752656936645508,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:18",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:40"
+          },
+          "name": "product should be removed from favorites",
+          "result": {
+            "duration": 5.0292887687683105,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:20",
+      "name": "Open favorites page",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.98044490814209,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:21",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:29"
+          },
+          "name": "user adds first product to favorites",
+          "result": {
+            "duration": 7.478954792022705,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:22",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:50"
+          },
+          "name": "user opens favorites page",
+          "result": {
+            "duration": 0.48430347442626953,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:23",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:55"
+          },
+          "name": "favorites page should be displayed",
+          "result": {
+            "duration": 0.887514591217041,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:25",
+      "name": "Product should appear in favorites list",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 7.957017183303833,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:29"
+          },
+          "name": "user adds first product to favorites",
+          "result": {
+            "duration": 7.965012788772583,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:27",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:50"
+          },
+          "name": "user opens favorites page",
+          "result": {
+            "duration": 0.41877102851867676,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:28",
+          "match": {
+            "arguments": [
+              {
+                "name": "product_name",
+                "value": "Sample Shirt Name"
+              }
+            ],
+            "location": "features/steps/favorites_steps.py:60"
+          },
+          "name": "favorite product \"Sample Shirt Name\" should be visible",
+          "result": {
+            "duration": 0.016984939575195312,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:30",
+      "name": "Open product details from favorites",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 6.375498533248901,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:31",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:29"
+          },
+          "name": "user adds first product to favorites",
+          "result": {
+            "duration": 7.450774192810059,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/favorites.feature:32",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:45"
+          },
+          "name": "user opens favorites page",
+          "result": {
+            "duration": 0.4824256896972656,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:33",
+          "match": {
+            "arguments": [
+              {
+                "name": "product_name",
+                "value": "Sample Shirt Name"
+              }
+            ],
+            "location": "features/steps/favorites_steps.py:65"
+          },
+          "name": "user opens favorite product \"Sample Shirt Name\"",
+          "result": {
+            "duration": 0.284818172454834,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:34",
+          "match": {
+            "arguments": [
+              {
+                "name": "product_name",
+                "value": "Sample Shirt Name"
+              }
+            ],
+            "location": "features/steps/favorites_steps.py:70"
+          },
+          "name": "product details page for \"Sample Shirt Name\" should be displayed",
+          "result": {
+            "duration": 0.062056779861450195,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:36",
+      "name": "Add multiple favorites",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 7.970842123031616,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:37",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:75"
+          },
+          "name": "user adds favorite products 0,1,2",
+          "result": {
+            "duration": 3.012209415435791,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/favorites.feature:38",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:50"
+          },
+          "name": "user opens favorites page",
+          "result": {
+            "duration": 0.4887700080871582,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:39",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:82"
+          },
+          "name": "multiple favorites should be visible",
+          "result": {
+            "duration": 1.9154419898986816,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario",
+      "location": "features/web/favorites.feature:41",
+      "name": "Remove all favorites",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 7.806619882583618,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/favorites.feature:42",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:87"
+          },
+          "name": "user adds favorite products 0,1",
+          "result": {
+            "duration": 3.0964646339416504,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/favorites.feature:43",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:45"
+          },
+          "name": "user opens favorites page",
+          "result": {
+            "duration": 0.47092247009277344,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/favorites.feature:44",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:93"
+          },
+          "name": "user removes all favorites",
+          "result": {
+            "duration": 0.012647390365600586,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/favorites.feature:45",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/favorites_steps.py:55"
+          },
+          "name": "favorites page should be displayed",
+          "result": {
+            "duration": 1.9174468517303467,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/favorites.feature:2",
+  "name": "Favorites / Wishlist functionality",
+  "status": "passed",
+  "tags": [
+    "smoke",
+    "regression",
+    "sanity",
+    "favorites"
+  ]
+},
+
+{
+  "elements": [
+    {
+      "keyword": "Scenario",
+      "location": "features/web/home.feature:5",
+      "name": "Add product to cart from home page",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/home.feature:6",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/home_steps.py:10"
+          },
+          "name": "user is logged in as \"student@qabrains.com\"",
+          "result": {
+            "duration": 20.54170823097229,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/home.feature:7",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/home_steps.py:65"
+          },
+          "name": "user adds a product to cart",
+          "result": {
+            "duration": 7.205352067947388,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/home.feature:8",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/home_steps.py:77"
+          },
+          "name": "product should be added successfully",
+          "result": {
+            "duration": 0.022722244262695312,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/home.feature:9",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/home_steps.py:86"
+          },
+          "name": "cart count should be updated",
+          "result": {
+            "duration": 7.04453706741333,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "smoke",
+        "home",
+        "cart"
+      ],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/home.feature:2",
+  "name": "Home page cart functionality",
+  "status": "passed",
+  "tags": [
+    "smoke",
+    "regression",
+    "sanity",
+    "home",
+    "cart"
+  ]
+},
+
+{
+  "elements": [
+    {
+      "keyword": "Background",
+      "location": "features/web/login.feature:4",
+      "name": "",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "name": "I navigate to the login page",
+          "step_type": "given"
+        }
+      ],
+      "type": "background"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:21",
+      "name": "Successful login and logout with valid credentials -- @1.1 Valid user credentials",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.405097961425781,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:8",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "student@qabrains.com"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"student@qabrains.com\"",
+          "result": {
+            "duration": 0.18111467361450195,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:9",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "Password123"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"Password123\"",
+          "result": {
+            "duration": 0.13491034507751465,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:10",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.1682436466217041,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:133"
+          },
+          "name": "I should be logged in successfully",
+          "result": {
+            "duration": 3.000824213027954,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:108"
+          },
+          "name": "I click the user menu button",
+          "result": {
+            "duration": 0.18911194801330566,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:13",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:116"
+          },
+          "name": "I click the Log out button",
+          "result": {
+            "duration": 0.5517992973327637,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:14",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:122"
+          },
+          "name": "I click the Logout confirmation button",
+          "result": {
+            "duration": 0.0015971660614013672,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:15",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:139"
+          },
+          "name": "I should be logged out",
+          "result": {
+            "duration": 0.94950270652771,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:31",
+      "name": "Login validation with invalid credentials -- @1.1 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 4.6832075119018555,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:24",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:90"
+          },
+          "name": "I enter email \"\"",
+          "result": {
+            "duration": 0.2134871482849121,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:25",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:96"
+          },
+          "name": "I enter password \"\"",
+          "result": {
+            "duration": 0.10433650016784668,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.1826462745666504,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Email is a required field"
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Email is a required field\"",
+          "result": {
+            "duration": 0.01779913902282715,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:32",
+      "name": "Login validation with invalid credentials -- @1.2 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 4.642247438430786,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:24",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:90"
+          },
+          "name": "I enter email \"\"",
+          "result": {
+            "duration": 0.25153279304504395,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:25",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:96"
+          },
+          "name": "I enter password \"\"",
+          "result": {
+            "duration": 0.08534598350524902,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.16316008567810059,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Password is a required field"
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Password is a required field\"",
+          "result": {
+            "duration": 0.023161888122558594,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:33",
+      "name": "Login validation with invalid credentials -- @1.3 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 4.406080961227417,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:24",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "test@qabrains.com"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"test@qabrains.com\"",
+          "result": {
+            "duration": 0.27033042907714844,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:25",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "123456"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"123456\"",
+          "result": {
+            "duration": 0.13523173332214355,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.1975245475769043,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Password is incorrect."
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Password is incorrect.\"",
+          "result": {
+            "duration": 1.920114278793335,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:34",
+      "name": "Login validation with invalid credentials -- @1.4 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 6.031171798706055,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:24",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "test@qabrains.com1"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"test@qabrains.com1\"",
+          "result": {
+            "duration": 0.25144505500793457,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:25",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "Password123"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"Password123\"",
+          "result": {
+            "duration": 0.1183481216430664,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.13871121406555176,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Username is incorrect."
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Username is incorrect.\"",
+          "result": {
+            "duration": 10.058615446090698,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/login.feature:2",
+  "name": "User Login Functionality",
+  "status": "passed",
+  "tags": [
+    "smoke",
+    "regression",
+    "sanity",
+    "login"
+  ]
+}
+]

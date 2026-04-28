@@ -1,0 +1,1615 @@
+[
+{
+  "elements": [
+    {
+      "keyword": "Background",
+      "location": "features/web/data_driven_examples.feature:4",
+      "name": "",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "name": "user is logged into ecommerce application",
+          "step_type": "given"
+        }
+      ],
+      "type": "background"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:14",
+      "name": "Add products to cart with different quantities -- @1.1 Product addition scenarios",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.754629611968994,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:9",
+          "name": "user adds products with indexes \"0\"",
+          "result": {
+            "duration": 0,
+            "status": "undefined"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:10",
+          "name": "cart badge should display \"1\"",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:15",
+      "name": "Add products to cart with different quantities -- @1.2 Product addition scenarios",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.239506721496582,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:9",
+          "name": "user adds products with indexes \"0,1,2\"",
+          "result": {
+            "duration": 0,
+            "status": "undefined"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:10",
+          "name": "cart badge should display \"3\"",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:16",
+      "name": "Add products to cart with different quantities -- @1.3 Product addition scenarios",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 4.817100524902344,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:9",
+          "name": "user adds products with indexes \"1,3,5,7\"",
+          "result": {
+            "duration": 0,
+            "status": "undefined"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:10",
+          "name": "cart badge should display \"4\"",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:27",
+      "name": "Cart quantity operations -- @1.1 Quantity manipulation scenarios",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.795514106750488,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:20",
+          "name": "user adds products with indexes \"0,1,2\"",
+          "result": {
+            "duration": 0,
+            "status": "undefined"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:21",
+          "name": "user opens cart page",
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:22",
+          "name": "user \"increase\" quantity by \"2\"",
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:23",
+          "name": "cart badge should display \"5\"",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:28",
+      "name": "Cart quantity operations -- @1.2 Quantity manipulation scenarios",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.862400770187378,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:20",
+          "name": "user adds products with indexes \"0,1,2\"",
+          "result": {
+            "duration": 0,
+            "status": "undefined"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:21",
+          "name": "user opens cart page",
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:22",
+          "name": "user \"decrease\" quantity by \"1\"",
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:23",
+          "name": "cart badge should display \"2\"",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:29",
+      "name": "Cart quantity operations -- @1.3 Quantity manipulation scenarios",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.510846138000488,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:20",
+          "name": "user adds products with indexes \"0,1\"",
+          "result": {
+            "duration": 0,
+            "status": "undefined"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:21",
+          "name": "user opens cart page",
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:22",
+          "name": "user \"increase\" quantity by \"3\"",
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:23",
+          "name": "cart badge should display \"5\"",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:43",
+      "name": "Checkout with different user details -- @1.1 User details scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.488908767700195,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:33",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.787314414978027,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:34",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.8549466133117676,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:35",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.05982184410095215,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:36",
+          "match": {
+            "arguments": [
+              {
+                "name": "first",
+                "value": "John"
+              },
+              {
+                "name": "last",
+                "value": "Doe"
+              },
+              {
+                "name": "zip_code",
+                "value": "400052"
+              }
+            ],
+            "location": "features/steps/checkout_steps.py:48"
+          },
+          "name": "user enters first name \"John\" last name \"Doe\" zip \"400052\"",
+          "result": {
+            "duration": 0.9686801433563232,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:37",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.118189573287964,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:38",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:82"
+          },
+          "name": "user finishes the order",
+          "result": {
+            "duration": 0.136474609375,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:39",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:87"
+          },
+          "name": "order confirmation page should be displayed",
+          "result": {
+            "duration": 2.944793462753296,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:44",
+      "name": "Checkout with different user details -- @1.2 User details scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 5.684738636016846,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:33",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 7.904412746429443,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:34",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.9174470901489258,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:35",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.06787419319152832,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:36",
+          "match": {
+            "arguments": [
+              {
+                "name": "first",
+                "value": "Jane"
+              },
+              {
+                "name": "last",
+                "value": "Smith"
+              },
+              {
+                "name": "zip_code",
+                "value": "400001"
+              }
+            ],
+            "location": "features/steps/checkout_steps.py:48"
+          },
+          "name": "user enters first name \"Jane\" last name \"Smith\" zip \"400001\"",
+          "result": {
+            "duration": 1.141491174697876,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:37",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.1114819049835205,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:38",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:82"
+          },
+          "name": "user finishes the order",
+          "result": {
+            "duration": 0.06652069091796875,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:39",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:87"
+          },
+          "name": "order confirmation page should be displayed",
+          "result": {
+            "duration": 2.925394058227539,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/data_driven_examples.feature:45",
+      "name": "Checkout with different user details -- @1.3 User details scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:33"
+          },
+          "name": "user is logged into ecommerce application",
+          "result": {
+            "duration": 6.190146446228027,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "Given",
+          "location": "features/web/data_driven_examples.feature:33",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:103"
+          },
+          "name": "user adds products with indexes 0,2",
+          "result": {
+            "duration": 8.111879110336304,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:34",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/cart_steps.py:57"
+          },
+          "name": "user opens cart page",
+          "result": {
+            "duration": 1.9214134216308594,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:35",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:27"
+          },
+          "name": "user proceeds to checkout",
+          "result": {
+            "duration": 0.14502167701721191,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/data_driven_examples.feature:36",
+          "match": {
+            "arguments": [
+              {
+                "name": "first",
+                "value": "Robert"
+              },
+              {
+                "name": "last",
+                "value": "Johnson"
+              },
+              {
+                "name": "zip_code",
+                "value": "400050"
+              }
+            ],
+            "location": "features/steps/checkout_steps.py:48"
+          },
+          "name": "user enters first name \"Robert\" last name \"Johnson\" zip \"400050\"",
+          "result": {
+            "duration": 1.1080517768859863,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:37",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:57"
+          },
+          "name": "user continues checkout",
+          "result": {
+            "duration": 3.1472949981689453,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/data_driven_examples.feature:38",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:82"
+          },
+          "name": "user finishes the order",
+          "result": {
+            "duration": 0.08245706558227539,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/data_driven_examples.feature:39",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/checkout_steps.py:87"
+          },
+          "name": "order confirmation page should be displayed",
+          "result": {
+            "duration": 2.95698618888855,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "datadriven"
+      ],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/data_driven_examples.feature:2",
+  "name": "Data-Driven Testing Examples",
+  "status": "failed",
+  "tags": [
+    "datadriven",
+    "examples"
+  ]
+},
+
+{
+  "elements": [
+    {
+      "keyword": "Background",
+      "location": "features/web/login.feature:4",
+      "name": "",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "name": "I navigate to the login page",
+          "step_type": "given"
+        }
+      ],
+      "type": "background"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:20",
+      "name": "Successful login and logout with valid credentials -- @1.1 Valid user credentials",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.176719427108765,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:9",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "test@qabrains.com"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"test@qabrains.com\"",
+          "result": {
+            "duration": 0.20361995697021484,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:10",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "Password123"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"Password123\"",
+          "result": {
+            "duration": 0.10866284370422363,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.1508023738861084,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:133"
+          },
+          "name": "I should be logged in successfully",
+          "result": {
+            "duration": 3.0062994956970215,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:13",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:108"
+          },
+          "name": "I click the user menu button",
+          "result": {
+            "duration": 10.02039361000061,
+            "error_message": [
+              "Traceback (most recent call last):",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\behave\\model.py\", line 1329, in run",
+              "    match.run(runner.context)",
+              "    ~~~~~~~~~^^^^^^^^^^^^^^^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\behave\\matchers.py\", line 98, in run",
+              "    self.func(context, *args, **kwargs)",
+              "    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^",
+              "  File \"features\\steps\\login_steps.py\", line 113, in step_click_user_menu",
+              "    _login(context).open_user_menu(username)",
+              "    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^",
+              "  File \"C:\\Raisha-TerraFinn\\practice_project\\playwright-python-QA-Brains\\pages\\login_page.py\", line 48, in open_user_menu",
+              "    self.page.get_by_role(\"button\", name=username).click()",
+              "    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 15573, in click",
+              "    self._sync(",
+              "    ~~~~~~~~~~^",
+              "        self._impl_obj.click(",
+              "        ^^^^^^^^^^^^^^^^^^^^^",
+              "    ...<9 lines>...",
+              "        )",
+              "        ^",
+              "    )",
+              "    ^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 115, in _sync",
+              "    return task.result()",
+              "           ~~~~~~~~~~~^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_locator.py\", line 160, in click",
+              "    return await self._frame.click(self._selector, strict=True, **params)",
+              "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_frame.py\", line 549, in click",
+              "    await self._channel.send(\"click\", self._timeout, locals_to_params(locals()))",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 69, in send",
+              "    return await self._connection.wrap_api_call(",
+              "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+              "    ...<3 lines>...",
+              "    )",
+              "    ^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 559, in wrap_api_call",
+              "    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None",
+              "playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.",
+              "Call log:",
+              "  - waiting for get_by_role(\"button\", name=\"student@qabrains.com\")",
+              ""
+            ],
+            "status": "failed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:14",
+          "name": "I click the Log out button",
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:15",
+          "name": "I click the Logout confirmation button",
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:16",
+          "name": "I should be logged out",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "smoke",
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:21",
+      "name": "Successful login and logout with valid credentials -- @1.2 Valid user credentials",
+      "status": "failed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.52335262298584,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:9",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "practice@qabrains.com"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"practice@qabrains.com\"",
+          "result": {
+            "duration": 0.16387200355529785,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:10",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "Password123"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"Password123\"",
+          "result": {
+            "duration": 0.08896398544311523,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.12158489227294922,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:133"
+          },
+          "name": "I should be logged in successfully",
+          "result": {
+            "duration": 2.9858062267303467,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:13",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:108"
+          },
+          "name": "I click the user menu button",
+          "result": {
+            "duration": 10.015650272369385,
+            "error_message": [
+              "Traceback (most recent call last):",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\behave\\model.py\", line 1329, in run",
+              "    match.run(runner.context)",
+              "    ~~~~~~~~~^^^^^^^^^^^^^^^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\behave\\matchers.py\", line 98, in run",
+              "    self.func(context, *args, **kwargs)",
+              "    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^",
+              "  File \"features\\steps\\login_steps.py\", line 113, in step_click_user_menu",
+              "    _login(context).open_user_menu(username)",
+              "    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^",
+              "  File \"C:\\Raisha-TerraFinn\\practice_project\\playwright-python-QA-Brains\\pages\\login_page.py\", line 48, in open_user_menu",
+              "    self.page.get_by_role(\"button\", name=username).click()",
+              "    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\sync_api\\_generated.py\", line 15573, in click",
+              "    self._sync(",
+              "    ~~~~~~~~~~^",
+              "        self._impl_obj.click(",
+              "        ^^^^^^^^^^^^^^^^^^^^^",
+              "    ...<9 lines>...",
+              "        )",
+              "        ^",
+              "    )",
+              "    ^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_sync_base.py\", line 115, in _sync",
+              "    return task.result()",
+              "           ~~~~~~~~~~~^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_locator.py\", line 160, in click",
+              "    return await self._frame.click(self._selector, strict=True, **params)",
+              "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_frame.py\", line 549, in click",
+              "    await self._channel.send(\"click\", self._timeout, locals_to_params(locals()))",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 69, in send",
+              "    return await self._connection.wrap_api_call(",
+              "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+              "    ...<3 lines>...",
+              "    )",
+              "    ^",
+              "  File \"C:\\Users\\raish\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 559, in wrap_api_call",
+              "    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None",
+              "playwright._impl._errors.TimeoutError: Locator.click: Timeout 10000ms exceeded.",
+              "Call log:",
+              "  - waiting for get_by_role(\"button\", name=\"student@qabrains.com\")",
+              ""
+            ],
+            "status": "failed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:14",
+          "name": "I click the Log out button",
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:15",
+          "name": "I click the Logout confirmation button",
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:16",
+          "name": "I should be logged out",
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "smoke",
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:22",
+      "name": "Successful login and logout with valid credentials -- @1.3 Valid user credentials",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.362795829772949,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:9",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "student@qabrains.com"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"student@qabrains.com\"",
+          "result": {
+            "duration": 0.09974217414855957,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:10",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "Password123"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"Password123\"",
+          "result": {
+            "duration": 0.05881953239440918,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:11",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.0794522762298584,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:12",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:133"
+          },
+          "name": "I should be logged in successfully",
+          "result": {
+            "duration": 2.9384114742279053,
+            "status": "passed"
+          },
+          "step_type": "then"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:13",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:108"
+          },
+          "name": "I click the user menu button",
+          "result": {
+            "duration": 0.16207361221313477,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:14",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:116"
+          },
+          "name": "I click the Log out button",
+          "result": {
+            "duration": 0.5725760459899902,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:15",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:122"
+          },
+          "name": "I click the Logout confirmation button",
+          "result": {
+            "duration": 0.0016384124755859375,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:16",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:139"
+          },
+          "name": "I should be logged out",
+          "result": {
+            "duration": 1.2741904258728027,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "smoke",
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:33",
+      "name": "Login validation with invalid credentials -- @1.1 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.3692076206207275,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:90"
+          },
+          "name": "I enter email \"\"",
+          "result": {
+            "duration": 0.15885138511657715,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:96"
+          },
+          "name": "I enter password \"\"",
+          "result": {
+            "duration": 0.0709681510925293,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:28",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.1178433895111084,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:29",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Email is a required field"
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Email is a required field\"",
+          "result": {
+            "duration": 0.017159700393676758,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "regression",
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:34",
+      "name": "Login validation with invalid credentials -- @1.2 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.353825092315674,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:90"
+          },
+          "name": "I enter email \"\"",
+          "result": {
+            "duration": 0.09827089309692383,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:96"
+          },
+          "name": "I enter password \"\"",
+          "result": {
+            "duration": 0.036834716796875,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:28",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.09246158599853516,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:29",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Password is a required field"
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Password is a required field\"",
+          "result": {
+            "duration": 0.009737253189086914,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "regression",
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:35",
+      "name": "Login validation with invalid credentials -- @1.3 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 4.690526247024536,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "test@qabrains.com"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"test@qabrains.com\"",
+          "result": {
+            "duration": 0.11536026000976562,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "123456"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"123456\"",
+          "result": {
+            "duration": 0.05843710899353027,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:28",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.10839176177978516,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:29",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Password is incorrect."
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Password is incorrect.\"",
+          "result": {
+            "duration": 1.8966364860534668,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "regression",
+        "datadriven"
+      ],
+      "type": "scenario"
+    },
+    {
+      "keyword": "Scenario Outline",
+      "location": "features/web/login.feature:36",
+      "name": "Login validation with invalid credentials -- @1.4 Invalid login scenarios",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "features/web/login.feature:5",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:23"
+          },
+          "name": "I navigate to the login page",
+          "result": {
+            "duration": 5.403589725494385,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "features/web/login.feature:26",
+          "match": {
+            "arguments": [
+              {
+                "name": "email",
+                "value": "test@qabrains.com1"
+              }
+            ],
+            "location": "features/steps/login_steps.py:78"
+          },
+          "name": "I enter email \"test@qabrains.com1\"",
+          "result": {
+            "duration": 0.19927048683166504,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:27",
+          "match": {
+            "arguments": [
+              {
+                "name": "password",
+                "value": "Password123"
+              }
+            ],
+            "location": "features/steps/login_steps.py:84"
+          },
+          "name": "I enter password \"Password123\"",
+          "result": {
+            "duration": 0.10430693626403809,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "features/web/login.feature:28",
+          "match": {
+            "arguments": [],
+            "location": "features/steps/login_steps.py:102"
+          },
+          "name": "I click the Login button",
+          "result": {
+            "duration": 0.1505570411682129,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "features/web/login.feature:29",
+          "match": {
+            "arguments": [
+              {
+                "name": "message",
+                "value": "Username is incorrect."
+              }
+            ],
+            "location": "features/steps/login_steps.py:145"
+          },
+          "name": "I should see error message \"Username is incorrect.\"",
+          "result": {
+            "duration": 10.079354047775269,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "regression",
+        "datadriven"
+      ],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "features/web/login.feature:2",
+  "name": "User Login Functionality",
+  "status": "failed",
+  "tags": [
+    "regression",
+    "login"
+  ]
+}
+]

@@ -1,0 +1,100 @@
+<testsuite name="web.favorites.Favorites / Wishlist functionality" tests="7" errors="0" failures="0" skipped="0" time="0.0" timestamp="2026-04-28T09:34:45.831717" hostname="RaishaBegum"><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Add product to favorites" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @smoke
+  Scenario: Add product to favorites
+    Given user is logged into ecommerce application ... untested in 0.000s
+    When user adds first product to favorites ... untested in 0.000s
+    Then product should be added to favorites ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Remove product from favorites" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Remove product from favorites
+    Given user is logged into ecommerce application ... untested in 0.000s
+    Given user adds first product to favorites ... untested in 0.000s
+    When user removes first product from favorites ... untested in 0.000s
+    Then product should be removed from favorites ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Open favorites page" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Open favorites page
+    Given user is logged into ecommerce application ... untested in 0.000s
+    Given user adds first product to favorites ... untested in 0.000s
+    When user opens favorites page ... untested in 0.000s
+    Then favorites page should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Product should appear in favorites list" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Product should appear in favorites list
+    Given user is logged into ecommerce application ... untested in 0.000s
+    Given user adds first product to favorites ... untested in 0.000s
+    When user opens favorites page ... untested in 0.000s
+    Then favorite product "Sample Shirt Name" should be visible ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Open product details from favorites" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Open product details from favorites
+    Given user is logged into ecommerce application ... untested in 0.000s
+    Given user adds first product to favorites ... untested in 0.000s
+    And user opens favorites page ... untested in 0.000s
+    When user opens favorite product "Sample Shirt Name" ... untested in 0.000s
+    Then product details page for "Sample Shirt Name" should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Add multiple favorites" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Add multiple favorites
+    Given user is logged into ecommerce application ... untested in 0.000s
+    When user adds favorite products 0,1,2 ... untested in 0.000s
+    And user opens favorites page ... untested in 0.000s
+    Then multiple favorites should be visible ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.favorites.Favorites / Wishlist functionality" name="Remove all favorites" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Remove all favorites
+    Given user is logged into ecommerce application ... untested in 0.000s
+    Given user adds favorite products 0,1 ... untested in 0.000s
+    And user opens favorites page ... untested in 0.000s
+    When user removes all favorites ... untested in 0.000s
+    Then favorites page should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

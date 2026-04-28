@@ -1,0 +1,119 @@
+<testsuite name="web.checkout.Checkout functionality" tests="7" errors="0" failures="0" skipped="0" time="0.0" timestamp="2026-04-28T09:34:45.810665" hostname="RaishaBegum"><testcase classname="web.checkout.Checkout functionality" name="Checkout page should load" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @smoke
+  Scenario: Checkout page should load
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    Then checkout information page should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.checkout.Checkout functionality" name="Successful order placement" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @smoke
+  Scenario: Successful order placement
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    When user enters checkout details ... untested in 0.000s
+    And user continues checkout ... untested in 0.000s
+    And user finishes the order ... untested in 0.000s
+    Then order confirmation page should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.checkout.Checkout functionality" name="Continue shopping after successful order" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Continue shopping after successful order
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    When user enters checkout details ... untested in 0.000s
+    And user continues checkout ... untested in 0.000s
+    And user finishes the order ... untested in 0.000s
+    And user clicks continue shopping ... untested in 0.000s
+    Then products page should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.checkout.Checkout functionality" name="Cancel checkout from information page" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression
+  Scenario: Cancel checkout from information page
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    When user cancels checkout ... untested in 0.000s
+    Then cart page labels should be visible ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.checkout.Checkout functionality" name="Submit checkout with blank fields" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression @negative
+  Scenario: Submit checkout with blank fields
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    When user continues checkout ... untested in 0.000s
+    Then checkout overview page should be displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.checkout.Checkout functionality" name="Submit checkout with missing first name" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression @negative
+  Scenario: Submit checkout with missing first name
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    When user enters first name "" last name "Begum" zip "400052" ... untested in 0.000s
+    And user continues checkout ... untested in 0.000s
+    Then checkout information page should remain displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="web.checkout.Checkout functionality" name="Submit checkout with missing zip code" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @regression @negative
+  Scenario: Submit checkout with missing zip code
+    Given user is logged into ecommerce application ... untested in 0.000s
+    And user adds products with indexes 0,2 ... untested in 0.000s
+    And user opens cart page ... untested in 0.000s
+    And user proceeds to checkout ... untested in 0.000s
+    When user enters first name "Raisha" last name "Begum" zip "" ... untested in 0.000s
+    And user continues checkout ... untested in 0.000s
+    Then checkout information page should remain displayed ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

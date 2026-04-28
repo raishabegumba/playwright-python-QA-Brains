@@ -1,0 +1,15 @@
+<testsuite name="web.home.Home page cart functionality" tests="1" errors="0" failures="0" skipped="0" time="0.0" timestamp="2026-04-28T09:34:45.834281" hostname="RaishaBegum"><testcase classname="web.home.Home page cart functionality" name="Add product to cart from home page" status="untested" time="0"><system-out>
+<![CDATA[
+@scenario.begin
+
+  @smoke @home @cart
+  Scenario: Add product to cart from home page
+    Given user is logged in as "student@qabrains.com" ... untested in 0.000s
+    When user adds a product to cart ... untested in 0.000s
+    Then product should be added successfully ... untested in 0.000s
+    And cart count should be updated ... untested in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>

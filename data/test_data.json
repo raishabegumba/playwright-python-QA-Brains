@@ -1,0 +1,121 @@
+{
+  "valid_credentials": [
+    {
+      "email": "student@qabrains.com",
+      "password": "Password123",
+      "description": "Valid student credentials"
+    },
+    {
+      "email": "test@qabrains.com",
+      "password": "Password123",
+      "description": "Valid test credentials"
+    },
+    {
+      "email": "practice@qabrains.com",
+      "password": "Password123",
+      "description": "Valid practice credentials"
+    }
+  ],
+  "invalid_credentials": [
+    {
+      "email": "invalid@example.com",
+      "password": "Password123",
+      "description": "Invalid email with valid password"
+    },
+    {
+      "email": "student@qabrains.com",
+      "password": "WrongPassword123",
+      "description": "Valid email with invalid password"
+    },
+    {
+      "email": "invalid@example.com",
+      "password": "WrongPassword123",
+      "description": "Both email and password invalid"
+    }
+  ],
+  "edge_cases": [
+    {
+      "email": "STUDENT@QABRAINS.COM",
+      "password": "Password123",
+      "description": "Uppercase email"
+    },
+    {
+      "email": "very.long.email.address.that.exceeds.normal.length@qabrains.com",
+      "password": "Password123",
+      "description": "Very long email address"
+    },
+    {
+      "email": "student@qabrains.com",
+      "password": "Password123!@#$%^&*()",
+      "description": "Password with special characters"
+    }
+  ],
+  
+  "checkout_data": [
+    {
+      "first_name": "John",
+      "last_name": "Doe",
+      "postal_code": "12345",
+      "description": "Valid checkout data"
+    },
+    {
+      "first_name": "Raisha",
+      "last_name": "Begum",
+      "postal_code": "34235",
+      "description": "Valid checkout data with different values"
+    },
+    {
+      "first_name": "",
+      "last_name": "Doe",
+      "postal_code": "12345",
+      "description": "Empty first name"
+    },
+    {
+      "first_name": "John",
+      "last_name": "",
+      "postal_code": "12345",
+      "description": "Empty last name"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Doe",
+      "postal_code": "",
+      "description": "Empty postal code"
+    },
+    {
+      "first_name": "   ",
+      "last_name": "Doe",
+      "postal_code": "12345",
+      "description": "First name with spaces only"
+    },
+    {
+      "first_name": "VeryLongFirstNameThatExceedsNormalLimits",
+      "last_name": "VeryLongLastNameThatExceedsNormalLimits",
+      "postal_code": "1234567890",
+      "description": "Long names and postal code"
+    },
+    {
+      "first_name": "John@123",
+      "last_name": "Doe#456",
+      "postal_code": "ABC123",
+      "description": "Names and postal code with special characters"
+    },
+    {
+      "first_name": "123",
+      "last_name": "456",
+      "postal_code": "789",
+      "description": "Numeric names and postal code"
+    }
+  ],
+  "error_messages": {
+    "required_email": "Email is a required field",
+    "required_password": "Password is a required field",
+    "incorrect_username": "Username is incorrect.",
+    "incorrect_password": "Password is incorrect.",
+    "neither_correct": "Neither email nor password"
+  },
+  "success_messages": {
+    "added_to_cart": "Added to cart",
+    "thank_you_order": "Thank you for your order!"
+  }
+}

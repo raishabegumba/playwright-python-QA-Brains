@@ -1,0 +1,9 @@
+behave==1.2.6
+playwright==1.52.0
+pytest==8.3.5
+allure-behave==2.13.5
+python-dotenv==1.0.1
+behave-parallel==1.2.4a1
+requests==2.32.3
+PyYAML==6.0.2
+colorlog==6.9.0
