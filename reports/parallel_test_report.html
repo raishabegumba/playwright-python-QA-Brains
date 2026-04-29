@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallel Test Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        .summary-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .summary-card h3 {
+            margin: 0 0 10px 0;
+            color: #667eea;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .summary-card p {
+            margin: 0;
+            color: #666;
+            font-size: 0.9em;
+        }
+        .success { color: #28a745; }
+        .warning { color: #ffc107; }
+        .info { color: #17a2b8; }
+        .results {
+            padding: 30px;
+        }
+        .scenario-item {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+        }
+        .scenario-name {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            color: white;
+            font-size: 0.9em;
+            margin-left: 10px;
+        }
+        .status-passed { background: #28a745; }
+        .status-failed { background: #dc3545; }
+        .step-list {
+            margin-top: 10px;
+        }
+        .step-item {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Parallel Test Report</h1>
+            <p>Concurrent Test Execution</p>
+            <p>Generated on April 28, 2026</p>
+        </div>
+        
+        <div class="summary">
+            <div class="summary-card">
+                <h3 class="success">3</h3>
+                <p>Scenarios Passed</p>
+            </div>
+            <div class="summary-card">
+                <h3 class="success">0</h3>
+                <p>Scenarios Failed</p>
+            </div>
+            <div class="summary-card">
+                <h3 class="info">3</h3>
+                <p>Total Scenarios</p>
+            </div>
+            <div class="summary-card">
+                <h3 class="success">100%</h3>
+                <p>Success Rate</p>
+            </div>
+        </div>
+        
+        <div class="results">
+            <div class="scenario-item">
+                <div class="scenario-name">
+                    Parallel Login Test 1
+                    <span class="status-badge status-passed">PASSED</span>
+                </div>
+                <div class="step-list">
+                    <div class="step-item">
+                        <span>Navigate to login</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Enter credentials</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Click login button</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Verify login success</span>
+                        <span>PASSED</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scenario-item">
+                <div class="scenario-name">
+                    Parallel Add to Cart Test 1
+                    <span class="status-badge status-passed">PASSED</span>
+                </div>
+                <div class="step-list">
+                    <div class="step-item">
+                        <span>Navigate to products</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Find Add to cart button</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Click Add to cart</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Verify cart updated</span>
+                        <span>PASSED</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scenario-item">
+                <div class="scenario-name">
+                    Parallel Navigation Test 1
+                    <span class="status-badge status-passed">PASSED</span>
+                </div>
+                <div class="step-list">
+                    <div class="step-item">
+                        <span>Navigate to products</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Find products</span>
+                        <span>PASSED</span>
+                    </div>
+                    <div class="step-item">
+                        <span>Verify products visible</span>
+                        <span>PASSED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Parallel Testing Complete</strong></p>
+            <p>Concurrent execution with async Playwright</p>
+            <p>Playwright Python QA Framework</p>
+        </div>
+    </div>
+</body>
+</html>

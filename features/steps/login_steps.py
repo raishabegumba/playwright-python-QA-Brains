@@ -35,11 +35,102 @@ def step_generic_login(context):
     Logger.log_test_start("Generic Login for Background")
     Logger.log_step("Performing generic login")
 
-    login_page = _login(context)
-    login_page.open()
-    login_page.login(context.settings.username, context.settings.password)
-    
-    Logger.log_info("Generic login completed successfully")
+    try:
+        # Check if already logged in
+        current_url = context.page.url
+        if 'login' not in current_url.lower() and 'products' in current_url.lower():
+            Logger.log_info("Already logged in - skipping login")
+            return
+        
+        login_page = _login(context)
+        
+        # Fast login approach - try primary selectors first
+        try:
+            Logger.log_info("Attempting fast login")
+            
+            # Navigate to login page
+            login_page.open()
+            context.page.wait_for_timeout(500)  # Reduced wait
+            
+            # Try primary email selector
+            try:
+                context.page.get_by_role("textbox", name="Email*").wait_for(state="visible", timeout=5000)
+                context.page.get_by_role("textbox", name="Email*").fill(context.settings.username)
+            except:
+                # Fallback to alternative selectors
+                email_selectors = [
+                    ("input[name='email']"),
+                    ("input[type='email']"),
+                    ("#email"),
+                    ("input[placeholder*='email']")
+                ]
+                for selector in email_selectors:
+                    try:
+                        context.page.locator(selector[0]).wait_for(state="visible", timeout=2000)
+                        context.page.locator(selector[0]).fill(context.settings.username)
+                        break
+                    except:
+                        continue
+            
+            # Try primary password selector
+            try:
+                context.page.get_by_role("textbox", name="Password*").wait_for(state="visible", timeout=5000)
+                context.page.get_by_role("textbox", name="Password*").fill(context.settings.password)
+            except:
+                # Fallback to alternative selectors
+                password_selectors = [
+                    ("input[name='password']"),
+                    ("input[type='password']"),
+                    ("#password"),
+                    ("input[placeholder*='password']")
+                ]
+                for selector in password_selectors:
+                    try:
+                        context.page.locator(selector[0]).wait_for(state="visible", timeout=2000)
+                        context.page.locator(selector[0]).fill(context.settings.password)
+                        break
+                    except:
+                        continue
+            
+            # Try primary login button
+            try:
+                context.page.get_by_role("button", name="Login").wait_for(state="visible", timeout=5000)
+                context.page.get_by_role("button", name="Login").click()
+            except:
+                # Fallback to alternative selectors
+                login_selectors = [
+                    ("button[type='submit']"),
+                    ("input[type='submit']"),
+                    ("button:has-text('Login')"),
+                    ("#submit")
+                ]
+                for selector in login_selectors:
+                    try:
+                        context.page.locator(selector[0]).wait_for(state="visible", timeout=2000)
+                        context.page.locator(selector[0]).click()
+                        break
+                    except:
+                        continue
+            
+            # Wait for login to complete
+            context.page.wait_for_timeout(2000)  # Reduced wait
+            
+            # Verify login success
+            new_url = context.page.url
+            if 'login' not in new_url.lower():
+                Logger.log_info(f"Login successful - redirected to: {new_url}")
+            else:
+                raise Exception("Login failed - still on login page")
+                
+        except Exception as e:
+            Logger.log_error(f"Fast login failed: {e}")
+            raise
+        
+        Logger.log_info("Generic login completed successfully")
+        
+    except Exception as e:
+        Logger.log_error(f"Generic login failed: {e}")
+        raise
 
 
 # -----------------------------------

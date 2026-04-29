@@ -1,68 +1,194 @@
-<testsuite name="web.data_driven_examples.Data-Driven Testing Examples" tests="9" errors="0" failures="0" skipped="0" time="0.0" timestamp="2026-04-28T09:34:45.823026" hostname="RaishaBegum"><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Add products to cart with different quantities -- @1.1 Product addition scenarios" status="untested" time="0"><system-out>
+<testsuite name="web.data_driven_examples.Data-Driven Testing Examples" tests="9" errors="5" failures="0" skipped="0" time="1458.942939" timestamp="2026-04-28T18:33:01.384931" hostname="RaishaBegum"><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Add products to cart with different quantities -- @1.1 Product addition scenarios" status="failed" time="59.336457"><error type="Exception" message="Email input field not found">
+<![CDATA[
+Failing step: Given user is logged into ecommerce application ... failed in 59.336s
+Location: features/web/data_driven_examples.feature:5
+Traceback (most recent call last):
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\model.py", line 1329, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\login_steps.py", line 89, in step_generic_login
+    raise Exception("Email input field not found")
+Exception: Email input field not found
+
+Captured stderr:
+18:07:07 | INFO     | LoginPage | Opening URL: https://practice.qabrains.com/ecommerce/login
+18:07:35 | INFO     | LoginPage | Opening URL: https://practice.qabrains.com/ecommerce/login
+18:08:01 | INFO     | LoginPage | Opening URL: https://practice.qabrains.com/ecommerce/login]]>
+</error><system-out>
 <![CDATA[
 @scenario.begin
 
   @datadriven
   Scenario Outline: Add products to cart with different quantities -- @1.1 Product addition scenarios
-    Given user is logged into ecommerce application ... untested in 0.000s
-    When user adds products with indexes "0" ... untested in 0.000s
-    Then cart badge should display "1" ... untested in 0.000s
+    Given user is logged into ecommerce application ... failed in 59.336s
+    When user adds products with indexes "0" ... undefined in 0.000s
+    Then cart badge should display "1" ... skipped in 0.000s
 
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Add products to cart with different quantities -- @1.2 Product addition scenarios" status="untested" time="0"><system-out>
+</system-out><system-err>
+<![CDATA[
+Captured stderr:
+18:07:07 | INFO     | LoginPage | Opening URL: https://practice.qabrains.com/ecommerce/login
+18:07:35 | INFO     | LoginPage | Opening URL: https://practice.qabrains.com/ecommerce/login
+18:08:01 | INFO     | LoginPage | Opening URL: https://practice.qabrains.com/ecommerce/login
+
+]]>
+</system-err></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Add products to cart with different quantities -- @1.2 Product addition scenarios" status="failed" time="1.134974"><error type="TargetClosedError" message="Page.wait_for_timeout: Target page, context or browser has been closed">
+<![CDATA[
+Failing step: Given user is logged into ecommerce application ... failed in 1.135s
+Location: features/web/data_driven_examples.feature:5
+Traceback (most recent call last):
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\model.py", line 1329, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\login_steps.py", line 175, in step_generic_login
+    context.page.wait_for_timeout(1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\sync_api\_generated.py", line 11496, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=timeout))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_page.py", line 1103, in wait_for_timeout
+    await self._main_frame.wait_for_timeout(timeout)
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_frame.py", line 844, in wait_for_timeout
+    await self._channel.send("waitForTimeout", None, {"waitTimeout": timeout})
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+]]>
+</error><system-out>
 <![CDATA[
 @scenario.begin
 
   @datadriven
   Scenario Outline: Add products to cart with different quantities -- @1.2 Product addition scenarios
-    Given user is logged into ecommerce application ... untested in 0.000s
-    When user adds products with indexes "0,1,2" ... untested in 0.000s
-    Then cart badge should display "3" ... untested in 0.000s
+    Given user is logged into ecommerce application ... failed in 1.135s
+    When user adds products with indexes "0,1,2" ... undefined in 0.000s
+    Then cart badge should display "3" ... skipped in 0.000s
 
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Add products to cart with different quantities -- @1.3 Product addition scenarios" status="untested" time="0"><system-out>
+</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Add products to cart with different quantities -- @1.3 Product addition scenarios" status="failed" time="0.492221"><error type="TargetClosedError" message="Page.wait_for_timeout: Target page, context or browser has been closed">
+<![CDATA[
+Failing step: Given user is logged into ecommerce application ... failed in 0.492s
+Location: features/web/data_driven_examples.feature:5
+Traceback (most recent call last):
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\model.py", line 1329, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\login_steps.py", line 175, in step_generic_login
+    context.page.wait_for_timeout(1000)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\sync_api\_generated.py", line 11496, in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=timeout))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_page.py", line 1103, in wait_for_timeout
+    await self._main_frame.wait_for_timeout(timeout)
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_frame.py", line 844, in wait_for_timeout
+    await self._channel.send("waitForTimeout", None, {"waitTimeout": timeout})
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+]]>
+</error><system-out>
 <![CDATA[
 @scenario.begin
 
   @datadriven
   Scenario Outline: Add products to cart with different quantities -- @1.3 Product addition scenarios
-    Given user is logged into ecommerce application ... untested in 0.000s
-    When user adds products with indexes "1,3,5,7" ... untested in 0.000s
-    Then cart badge should display "4" ... untested in 0.000s
+    Given user is logged into ecommerce application ... failed in 0.492s
+    When user adds products with indexes "1,3,5,7" ... undefined in 0.000s
+    Then cart badge should display "4" ... skipped in 0.000s
 
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Cart quantity operations -- @1.1 Quantity manipulation scenarios" status="untested" time="0"><system-out>
+</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Cart quantity operations -- @1.1 Quantity manipulation scenarios" status="failed" time="81.447078"><error type="Exception" message="Email input field not found">
+<![CDATA[
+Failing step: Given user is logged into ecommerce application ... failed in 81.447s
+Location: features/web/data_driven_examples.feature:5
+Traceback (most recent call last):
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\model.py", line 1329, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\login_steps.py", line 89, in step_generic_login
+    raise Exception("Email input field not found")
+Exception: Email input field not found
+]]>
+</error><system-out>
 <![CDATA[
 @scenario.begin
 
   @datadriven
   Scenario Outline: Cart quantity operations -- @1.1 Quantity manipulation scenarios
-    Given user is logged into ecommerce application ... untested in 0.000s
-    Given user adds products with indexes "0,1,2" ... untested in 0.000s
-    And user opens cart page ... untested in 0.000s
-    When user "increase" quantity by "2" ... untested in 0.000s
-    Then cart badge should display "5" ... untested in 0.000s
+    Given user is logged into ecommerce application ... failed in 81.447s
+    Given user adds products with indexes "0,1,2" ... undefined in 0.000s
+    And user opens cart page ... skipped in 0.000s
+    When user "increase" quantity by "2" ... undefined in 0.000s
+    Then cart badge should display "5" ... skipped in 0.000s
 
 @scenario.end
 --------------------------------------------------------------------------------
 ]]>
-</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Cart quantity operations -- @1.2 Quantity manipulation scenarios" status="untested" time="0"><system-out>
+</system-out></testcase><testcase classname="web.data_driven_examples.Data-Driven Testing Examples" name="Cart quantity operations -- @1.2 Quantity manipulation scenarios" status="failed" time="1316.532208"><error type="Exception" message="Email input field not found">
+<![CDATA[
+Failing step: Given user is logged into ecommerce application ... failed in 1316.532s
+Location: features/web/data_driven_examples.feature:5
+Traceback (most recent call last):
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\model.py", line 1329, in run
+    match.run(runner.context)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\raish\AppData\Local\Programs\Python\Python314\Lib\site-packages\behave\matchers.py", line 98, in run
+    self.func(context, *args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "features\steps\login_steps.py", line 89, in step_generic_login
+    context.page.locator(selector[0]).wait_for(state="visible", timeout=2000)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: Email input field not found
+]]>
+</error><system-out>
 <![CDATA[
 @scenario.begin
 
   @datadriven
   Scenario Outline: Cart quantity operations -- @1.2 Quantity manipulation scenarios
-    Given user is logged into ecommerce application ... untested in 0.000s
-    Given user adds products with indexes "0,1,2" ... untested in 0.000s
-    And user opens cart page ... untested in 0.000s
-    When user "decrease" quantity by "1" ... untested in 0.000s
-    Then cart badge should display "2" ... untested in 0.000s
+    Given user is logged into ecommerce application ... failed in 1316.532s
+    Given user adds products with indexes "0,1,2" ... undefined in 0.000s
+    And user opens cart page ... skipped in 0.000s
+    When user "decrease" quantity by "1" ... undefined in 0.000s
+    Then cart badge should display "2" ... skipped in 0.000s
 
 @scenario.end
 --------------------------------------------------------------------------------

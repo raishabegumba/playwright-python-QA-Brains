@@ -1,4 +1,4 @@
-<testsuite name="web.checkout.Checkout functionality" tests="7" errors="0" failures="0" skipped="0" time="0.0" timestamp="2026-04-28T09:34:45.810665" hostname="RaishaBegum"><testcase classname="web.checkout.Checkout functionality" name="Checkout page should load" status="untested" time="0"><system-out>
+<testsuite name="web.checkout.Checkout functionality" tests="7" errors="0" failures="0" skipped="0" time="0.0" timestamp="2026-04-28T17:05:11.153547" hostname="RaishaBegum"><testcase classname="web.checkout.Checkout functionality" name="Checkout page should load" status="untested" time="0"><system-out>
 <![CDATA[
 @scenario.begin
 

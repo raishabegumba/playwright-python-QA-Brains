@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Reports (keep final reports, ignore intermediate)
+reports/final_100_percent_cross_browser_results.json
+reports/clean_100_percent_cross_browser_results.json
+reports/comprehensive_cross_browser_results.json
+reports/cross_browser_chrome_results.json
+reports/fixed_comprehensive_cross_browser_results.json
+reports/improved_cross_browser_results.json
+reports/robust_cross_browser_results.json
+reports/smart_100_percent_cross_browser_results.json
+reports/ultimate_100_percent_cross_browser_results.json
+reports/firefox_100_percent_solution_results.json
+reports/firefox_final_fix_results.json
+reports/firefox_single_session_fix_results.json
+reports/chrome_smoke_cross_browser.json
+
+# Test artifacts
+screenshots/
+videos/
+traces/
+playwright-report/
+test-results/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Behave
+.behave/
+
+# Temporary files
+*.tmp
+*.temp
+pretty.output
+
+# Debug and test files
+check_*.py
+test_*.py
+debug_*.py
+*_backup.py
+*_conflict.py
+*_old.py

@@ -24,13 +24,28 @@ class LoginPage(BasePage):
     # -----------------------------
 
     def enter_email(self, email: str):
-        self.fill(self.email_field, email)
+        try:
+            self.page.get_by_role("textbox", name="Email*").wait_for(state="visible", timeout=15000)
+            self.page.get_by_role("textbox", name="Email*").fill(email)
+        except Exception as e:
+            self.log.error(f"Failed to enter email: {e}")
+            raise
 
     def enter_password(self, password: str):
-        self.fill(self.password_field, password)
+        try:
+            self.page.get_by_role("textbox", name="Password*").wait_for(state="visible", timeout=15000)
+            self.page.get_by_role("textbox", name="Password*").fill(password)
+        except Exception as e:
+            self.log.error(f"Failed to enter password: {e}")
+            raise
 
     def click_login(self):
-        self.click(self.login_button)
+        try:
+            self.page.get_by_role("button", name="Login").wait_for(state="visible", timeout=15000)
+            self.page.get_by_role("button", name="Login").click()
+        except Exception as e:
+            self.log.error(f"Failed to click login button: {e}")
+            raise
 
     def login(self, email, password):
         self.enter_email(email)
